@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+
+  <!-- Círculos decorativos cinzas no canto direito/centro -->
+  <circle cx="720" cy="310" r="180" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+  <circle cx="720" cy="310" r="260" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+  <circle cx="720" cy="310" r="340" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+
+  <!-- Card principal escuro — grande, começa bem à esquerda -->
+  <rect x="0" y="40" width="820" height="520" rx="14" fill="#1f3e5a"/>
+
+  <!-- Barra topo salmão -->
+  <rect x="0" y="40" width="820" height="72" rx="14" fill="#ff6f6f"/>
+  <rect x="0" y="96" width="820" height="16" fill="#ff6f6f"/>
+
+  <!-- Bolinhas da barra -->
+  <circle cx="36" cy="76" r="10" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="64" cy="76" r="10" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="92" cy="76" r="10" fill="rgba(255,255,255,0.4)"/>
+
+  <!-- Card branco esquerdo (imagem com círculo) -->
+  <rect x="24" y="130" width="290" height="210" rx="10" fill="#ffffff"/>
+  <!-- Círculo escuro grande dentro do card branco -->
+  <circle cx="169" cy="224" r="60" fill="#1f3e5a"/>
+
+  <!-- Card branco direito (gráfico de linha) -->
+  <rect x="334" y="130" width="460" height="210" rx="10" fill="#ffffff"/>
+  <!-- Linha do gráfico salmão -->
+  <polyline
+    points="354,310 410,250 470,272 540,210 610,238 680,190 740,215 800,178"
+    fill="none" stroke="#ff6f6f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Linhas de texto simuladas no fundo do card escuro -->
+  <rect x="24" y="368" width="640" height="14" rx="5" fill="rgba(255,255,255,0.1)"/>
+  <rect x="24" y="392" width="500" height="14" rx="5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="24" y="416" width="580" height="14" rx="5" fill="rgba(255,255,255,0.07)"/>
+  <rect x="24" y="440" width="420" height="14" rx="5" fill="rgba(255,255,255,0.07)"/>
+
+  <!-- Seta decorativa saindo para fora do card pela direita -->
+  <line x1="810" y1="430" x2="870" y2="510" stroke="#ff6f6f" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="848,494 870,510 852,528" fill="none" stroke="#ff6f6f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

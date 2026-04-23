@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+
+  <!-- Círculos decorativos no lado esquerdo -->
+  <circle cx="160" cy="320" r="180" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+  <circle cx="160" cy="320" r="260" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+  <circle cx="160" cy="320" r="340" fill="none" stroke="#d8dce4" stroke-width="1.5"/>
+
+  <!-- Base do laptop -->
+  <rect x="20" y="500" width="820" height="26" rx="8" fill="#c0c5ce"/>
+  <rect x="0" y="522" width="860" height="14" rx="5" fill="#adb2ba"/>
+
+  <!-- Tampa (tela) — grande, começa bem à esquerda -->
+  <rect x="44" y="30" width="772" height="476" rx="14" fill="#c0c5ce"/>
+  <rect x="56" y="42" width="748" height="452" rx="10" fill="#ffffff"/>
+
+  <!-- Barra topo salmão -->
+  <rect x="56" y="42" width="748" height="68" rx="10" fill="#ff6f6f"/>
+  <rect x="56" y="96" width="748" height="14" fill="#ff6f6f"/>
+
+  <!-- Bolinhas da barra -->
+  <circle cx="86" cy="76" r="9" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="112" cy="76" r="9" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="138" cy="76" r="9" fill="rgba(255,255,255,0.4)"/>
+
+  <!-- Sidebar esquerda -->
+  <rect x="72" y="132" width="190" height="18" rx="5" fill="#d8dce4"/>
+  <rect x="72" y="160" width="190" height="120" rx="8" fill="#e8eaef"/>
+  <rect x="72" y="294" width="190" height="18" rx="5" fill="#d8dce4"/>
+  <rect x="72" y="320" width="190" height="90" rx="8" fill="#e8eaef"/>
+  <rect x="72" y="424" width="190" height="18" rx="5" fill="#d8dce4"/>
+  <rect x="72" y="450" width="190" height="32" rx="8" fill="#e8eaef"/>
+
+  <!-- Conteúdo principal -->
+  <rect x="284" y="132" width="492" height="20" rx="5" fill="#d8dce4"/>
+  <rect x="284" y="164" width="360" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="184" width="430" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="204" width="300" height="13" rx="4" fill="#e8eaef"/>
+
+  <rect x="284" y="234" width="492" height="110" rx="8" fill="#f0f2f6"/>
+
+  <rect x="284" y="360" width="492" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="380" width="380" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="400" width="440" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="430" width="492" height="13" rx="4" fill="#d8dce4"/>
+  <rect x="284" y="450" width="320" height="13" rx="4" fill="#e8eaef"/>
+  <rect x="284" y="470" width="400" height="13" rx="4" fill="#e8eaef"/>
+
+  <!-- Webcam -->
+  <circle cx="430" cy="50" r="7" fill="#adb2ba"/>
+</svg>

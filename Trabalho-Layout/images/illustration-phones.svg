@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 620">
+
+  <!-- Celular esquerdo — maior, tela salmão (app Blogr) -->
+  <rect x="0" y="100" width="220" height="440" rx="30" fill="#111827"/>
+  <rect x="10" y="110" width="200" height="420" rx="24" fill="#ff6f6f"/>
+  <!-- notch -->
+  <rect x="74" y="110" width="66" height="20" rx="10" fill="#111827"/>
+  <!-- logo -->
+  <text x="110" y="342" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">Blogr</text>
+
+  <!-- Celular direito — menor, levemente na frente, tela branca/cinza -->
+  <rect x="200" y="180" width="200" height="400" rx="26" fill="#111827"/>
+  <rect x="210" y="190" width="180" height="380" rx="20" fill="#f0f2f5"/>
+  <!-- notch -->
+  <rect x="268" y="190" width="56" height="16" rx="8" fill="#111827"/>
+  <!-- linhas de interface -->
+  <rect x="226" y="230" width="148" height="14" rx="5" fill="#d4d8df"/>
+  <rect x="226" y="252" width="110" height="11" rx="4" fill="#e2e5ea"/>
+  <rect x="226" y="282" width="148" height="80" rx="8" fill="#dde0e7"/>
+  <rect x="226" y="376" width="80" height="11" rx="4" fill="#d4d8df"/>
+  <rect x="226" y="396" width="148" height="11" rx="4" fill="#e2e5ea"/>
+  <rect x="226" y="414" width="120" height="11" rx="4" fill="#e2e5ea"/>
+  <rect x="226" y="442" width="148" height="11" rx="4" fill="#d4d8df"/>
+  <rect x="226" y="460" width="100" height="11" rx="4" fill="#e2e5ea"/>
+  <rect x="226" y="478" width="130" height="11" rx="4" fill="#e2e5ea"/>
+  <rect x="226" y="500" width="148" height="11" rx="4" fill="#d4d8df"/>
+  <rect x="226" y="518" width="90" height="11" rx="4" fill="#e2e5ea"/>
+</svg>
